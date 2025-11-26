@@ -9,7 +9,7 @@
 - 优雅退出：响应 `SIGINT` / `SIGTERM`。
 - 支持 YAML 配置文件集中配置 program 名称、日志文件、超时阈值。
 - fsnotify 事件触发，尽量低延迟读取，新平台不支持时自动回退到轮询。
-- 跨平台构建脚本，产出 Linux/macOS/Windows、amd64/arm64 二进制。
+- 跨平台构建脚本，产出 Linux/macOS/、amd64/arm64 二进制。
 - 支持后台运行：`-d` 自动转后台，无需追加 `&`，自身日志写到 `logs/logmonitoring.log`。
 
 ## 使用说明
