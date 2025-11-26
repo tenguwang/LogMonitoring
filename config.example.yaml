@@ -1,0 +1,13 @@
+interval: 2s
+
+jobs:
+  - program: service_a
+    log_files:
+      - /var/log/service_a/app.log
+      - /var/log/service_a/job.log
+    idle: 30m
+
+  - program: service_b
+    log_files:
+      - /var/log/service_b/app.log
+    idle: 45m
